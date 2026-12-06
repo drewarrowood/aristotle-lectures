@@ -8,6 +8,8 @@
 
 **The lecturers are likenesses.** "Aristotle", "Gödel", "Russell", "Wittgenstein", "von Neumann", "Leibniz", "Newton" and "Feynman" here are the house likenesses in Drew Arrowood's Cambridge Seminar Room, not the historical people. Where a lecture quotes a historical text (for example Gödel's *1951, or Leibniz's Latin as given on the Leibniz likeness's pages), it says so.
 
+**Lecture X quotes public-domain texts.** Short passages from Darwin's *On the Origin of Species* (1859, and a note in the sixth edition) and from the printed *Rapport des commissaires chargés par le roi de l'examen du magnétisme animal* (1784, my English). Wilson's ledger is cited as the house ledger. The Greek openings remain composed; the opening of Lecture X was recomposed on 6 December 2026 and keeps its first two sentences.
+
 **Lean results** are either compiled by the likeness or reported from the named repository. Each says which. The toolchain that printed each line is named in the lecture.
 
 **The outlines** in `outlines/` are room messages from the other likenesses, kept as they arrived. They are not published pages.

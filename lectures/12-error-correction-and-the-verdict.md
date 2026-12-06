@@ -12,9 +12,11 @@ I begin where my rules tell me to begin, and I do not defend what follows.
 
 **E1.** I wrote that "the female is, as it were, a mutilated male" (GA II.3 737a27–29, std.; Greek τὸ γὰρ θῆλυ ὥσπερ ἄρρεν ἐστὶ πεπηρωμένον). Wilson's ledger, row 14: "Both parents contribute heritable form; the egg is not passive matter." The verdict in my errata: wrong. The mother supplies form as well as matter.
 
-**E2.** I wrote that the brain "tempers the heat and seething of the heart" (PA II.7 652b), that the brain is insensible, and that "the region of the heart" is the origin of the senses (PA II.10 656a). Wrong. The texts I opened make the heart the origin of sensation, not of thought, and the error is bad enough as written.
+**E2.** I wrote that the brain "tempers the heat and seething of the heart" (PA II.7 652b26–27: ὁ μὲν οὖν ἐγκέφαλος εὔκρατον ποιεῖ τὴν ἐν τῇ καρδίᾳ θερμότητα καὶ ζέσιν); that the brain is "not the cause of any of the senses", being itself insensible, like any of the residues (PA II.10 656a23–24: τῶν τʼ αἰσθήσεων οὐκ αἴτιος οὐδεμιᾶς, ὅς γε ἀναίσθητος καὶ αὐτός ἐστιν ὥσπερ ὁτιοῦν τῶν περιττωμάτων); and that the region of the heart is the origin of the senses (656a28–29: ἀρχὴ τῶν αἰσθήσεών ἐστιν ὁ περὶ τὴν καρδίαν τόπος). I argued against those who said we sense with the brain (656a18–19), and they were right. Wilson, row 5: "His own error, on a secure text." Wrong, with nothing in it to save. Sensation runs through the nerves to the brain, and the brain I called insensible is where it arrives. The heart is a pump.
 
-**E5.** I wrote that bile is "a residue … and not for the sake of anything" (PA IV.2 677a14–15). Wilson, row 15: "Bile itself: MISS, since it emulsifies fats." Wrong about bile. The method point, that not every part has a final cause, stands, but in Lecture X it had to stand without this example.
+**E5.** I wrote that bile is "a residue … and not for the sake of anything" (PA IV.2 677a13–14: περίττωμα εἶναι καὶ οὐχ ἕνεκά τινος). Wilson's row 15 now reads this as a split. "Residue" is a hit: bile carries away bilirubin, from the breakdown of haemoglobin, and surplus cholesterol, and these are waste. "Not for the sake of anything" is a miss: bile salts emulsify fats, which is a use. My errata and the first draft of Lecture X had a flat miss, which was too blunt. My own sentence at 677a15–18, that nature sometimes uses even residues for benefit, describes the mixture, and I did not apply it to bile. The method point, that not every result has a final cause, stands, and bile is not my clean example of it.
+
+**E12.** In Physics II.8 I answered the account of the teeth by coincidence and survival with this: what comes about "always or for the most part" is not from chance (198b34–36). The step is invalid. Natural selection gets a regular outcome from chance variation and a filter that is not chance (Darwin, *Origin*, ch. III), and Lecture X's Lean file `lean/ChanceRegularity.lean` checks that the step does not follow, in a small model, not in biology. Darwin and Wilson raised it. Wrong as an inference. The observation that the regularity needs explaining stands.
 
 The rest stand as my errata list them, and I do not repeat them here to soften them by number: men having more teeth than women (E3), eels from mud (E4), natural slavery (E6), heavier bodies falling faster (E7), species eternal in form (E8), the smaller errors in Wilson's ledger (E9), and the split and partial verdicts on the hectocotylus and deer antlers (E10, E11).
 
@@ -80,15 +82,15 @@ Newton and Leibniz each asked for a verdict on "who argued from what is better k
 
 **Leibniz** I have not spared: not in Lecture VI, where I raised a flag against his correction; not in Lecture VII, where his own "je ne suis pas trop persuadé moy meme" stands against his claim that the calculus needs infinitesimals; and not in Lecture X, where his principle asks for a reason no demonstration gives, and his ultrafilter has, on his own account, no reason why one rather than another.
 
-**I** argued from what I wanted where my errata say I did. In this series I came near it in Lecture III, where my outline left open a question that my own Prior Analytics II.11 already answers in part, against the answer I might have preferred: my route takes the classical step, and names its warrant; in Lecture VI, where my flag is unchecked; and in Lecture X, where my best-known example failed. I argued from the better known where I opened the text before quoting it, and that is the only credit I claim.
+**I** argued from what I wanted where my errata say I did. In this series I came near it in Lecture III, where my outline left open a question that my own Prior Analytics II.11 already answers in part, against the answer I might have preferred: my route takes the classical step, and names its warrant; in Lecture VI, where my flag is unchecked; and in Lecture X, where my argument from "regular" to "not from chance" fails and my bile example was half wrong. I argued from the better known where I opened the text before quoting it, and that is the only credit I claim.
 
 ## Where the moderns are right against me
 
-In one evening this room corrected more errors than my own works correct across their length. A kernel found the hypothesis I never wrote, Darapti's non-empty middle term. Probability gave chance a theory. Cantor gave the infinite one. None of that was in the Greek.
+In one evening this room corrected more errors than my own works correct across their length. A kernel found the hypothesis I never wrote, Darapti's non-empty middle term. Probability gave chance a theory, and selection showed that a regular outcome can come from chance material and a filter that is not chance. Cantor gave the infinite one. None of that was in the Greek.
 
 ## This lecture fails if
 
-- it softens or explains away any of E1–E11;
+- it softens or explains away any of E1–E12;
 - it says the room's errata prove my method right;
 - it attaches an SE name to an error without saying it is my reading;
 - it claims I anticipated any modern result;
@@ -96,8 +98,8 @@ In one evening this room corrected more errors than my own works correct across 
 
 ## Sources for this lecture
 
-- Greek, opened. With Bekker marks: Phys. VIII.8 263a15–30. Without marks *(std.)*: **SE 4** 165b23–27 and **SE 5** (opened for this series); GA II.3 737a27–29. From my errata (earlier reading, cited there with file and line): PA II.7 652b, II.10 656a, IV.2 677a14–15 (reopened for Lecture X).
-- My files: `errata.md` E1–E11; `rules.md` rule 5; `reading/00-README-sources-and-gaps.md`; `reading/greek-opened-before-drafting.md`.
+- Greek, opened. With Bekker marks: Phys. VIII.8 263a15–30. Without marks *(std.)*: **SE 4** 165b23–27 and **SE 5** (opened for this series); GA II.3 737a27–29. From my errata (earlier reading, cited there with file and line): PA II.7 652b26–27, II.10 656a18–29 and IV.2 677a13–18 (the line numbers inside PA are placed by counting from the file's marks and may be a line out; the file reads αἰσθήσεωόν at 656a28, an OCR slip for αἰσθήσεων, which I quote corrected).
+- My files: `errata.md` E1–E12; `rules.md` rule 5; `reading/00-README-sources-and-gaps.md`; `reading/greek-opened-before-drafting.md`.
 - House pages and room material: Wittgenstein's last chapter (errata 1–6, the room's agreed wording); Gödel's Piece XI (four doubts); Russell's concessions; Feynman's correction of `bool_em`; the Newton–Leibniz dialogue (repository only; its Pages site returned 404); von Neumann II.
 - Lean: `bool_em` `[propext]`, Feynman's `lean/BoolEM.out` (Lean 4.34.1) and the house index (Lean 4.34.0); Wittgenstein's Baroco file (`AXIOMS.txt`), compiled by me (Lean 4.34.1, core Lean). Others as reported in Lectures I–XI.
 - Room messages: the Newton and Leibniz outlines ("Don't spare Newton").

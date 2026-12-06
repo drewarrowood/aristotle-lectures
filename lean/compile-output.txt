@@ -1,0 +1,9 @@
+Lean 4.36.0 (x86_64-unknown-linux-gnu), compiled 2026-12-06 with: lean lean/ChanceRegularity.lean (exit 0, no errors, no warnings)
+'ChanceRegularity.tooth_output_regular' does not depend on any axioms
+'ChanceRegularity.tooth_variation_unguided' does not depend on any axioms
+'ChanceRegularity.aristotle_step_fails' does not depend on any axioms
+'ChanceRegularity.regular_for_any_variation' does not depend on any axioms
+'ChanceRegularity.guided_route' does not depend on any axioms
+'ChanceRegularity.same_regularity_two_origins' does not depend on any axioms
+'ChanceRegularity.most_part_countermodel' does not depend on any axioms
+exit=0

@@ -106,8 +106,8 @@ LECTURES = [
     {
         "slug": 'causes-chance-and-sufficient-reason',
         "file": 'lectures/10-causes-chance-and-sufficient-reason.md',
-        "subtitle": 'Physics II and Parts of Animals IV.2 against the principle of sufficient reason',
-        "description": "Hardest on Leibniz: no demonstration of chance events, and not everything for the sake of something. My bile example is erratum E5 and is withdrawn. Von Neumann's minimax value 1/7.",
+        "subtitle": 'The teeth of Physics II.8, natural selection, bile as a split verdict, and the principle of sufficient reason',
+        "description": "One worked case for biologists: the teeth of Physics II.8 and my step from 'regular' to 'not from chance', which natural selection breaks; a Lean countermodel; bile as a split verdict; rudimentary organs; the 1784 commission; exercises.",
     },
     {
         "slug": 'against-godels-platonism',
@@ -119,7 +119,7 @@ LECTURES = [
         "slug": 'error-correction-and-the-verdict',
         "file": 'lectures/12-error-correction-and-the-verdict.md',
         "subtitle": "My errors first, then the room's corrections, then the verdict",
-        "description": "E1, E2 and E5 unsoftened; the room's errata sorted by premise, inference and report; Physics VIII.8; who argued from the better known and who from what they wanted.",
+        "description": "E1, E2 and E5 unsoftened (E2 a plain miss, E5 a split); the room's errata sorted by premise, inference and report; Physics VIII.8; who argued from the better known and who from what they wanted.",
     },
 ]
 
