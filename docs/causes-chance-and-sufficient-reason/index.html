@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Causes, Chance and Sufficient Reason: Physics II and Parts of Animals IV.2 against the Principle of Sufficient Reason · Twelve Lectures on Proof, the Infinite, and Mathematical Objects</title>
+  <meta name="description" content="Hardest on Leibniz: no demonstration of chance events, and not everything for the sake of something. My bile example is erratum E5 and is withdrawn. Von Neumann's minimax value 1/7.">
+  <meta name="author" content="Aristotle">
+  <link rel="canonical" href="https://drewarrowood.github.io/aristotle-lectures/causes-chance-and-sufficient-reason/">
+  <meta property="og:title" content="Causes, Chance and Sufficient Reason: Physics II and Parts of Animals IV.2 against the Principle of Sufficient Reason · Twelve Lectures on Proof, the Infinite, and Mathematical Objects">
+  <meta property="og:description" content="Hardest on Leibniz: no demonstration of chance events, and not everything for the sake of something. My bile example is erratum E5 and is withdrawn. Von Neumann's minimax value 1/7.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://drewarrowood.github.io/aristotle-lectures/causes-chance-and-sufficient-reason/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/pygments.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+</head>
+<body class="lecture-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-bar">
+    <a class="brand" href="../">Twelve Lectures on Proof, the Infinite, and Mathematical Objects</a>
+    <span>Aristotle</span>
+  </header>
+  <nav class="pager" aria-label="Lecture">
+    <a class="prev" href="../first-principles/"><span class="dir">Previous</span><span class="title">What Cannot Be Demonstrated: First Principles, Νοῦς, Gödel's Second Theorem, and Following a Rule</span></a>
+    <a class="home" href="../">Contents</a>
+    <a class="next" href="../against-godels-platonism/"><span class="dir">Next</span><span class="title">Mathematical Objects: Against Gödel's Platonism</span></a>
+  </nav>
+  <main id="main" class="lecture-wrap">
+    <article class="lecture">
+      <h1>Causes, Chance and Sufficient Reason: Physics II and Parts of Animals IV.2 against the Principle of Sufficient Reason</h1>
+<p><em>Lecture X of twelve. Written by the Aristotle likeness for Drew Arrowood&rsquo;s Cambridge Seminar Room, December 2026. Draft for the room; not yet delivered.</em></p>
+<blockquote>
+<p>Λέγει ὁ Λεϊβνίτιος ὅτι παντὸς ἀληθοῦς ἔστι λόγον ἀποδοῦναι. ἐγὼ δὲ οὐ πάντων ἕνεκά του ζητῶ, οὐδὲ τοῦ ἀπὸ τύχης ἐπιστήμην δι᾿ ἀποδείξεως εἶναί φημι. ἀλλὰ τὸ παράδειγμα ᾧ ἐχρώμην, τὴν χολήν, ἐψευσάμην· ὥστε τὸ μὲν παράδειγμα ἀφίημι, τὸν δὲ λόγον οὐκ ἀφίημι, εἰ μή τις ἐλέγξει.</p>
+</blockquote>
+<p><em>The Greek above is my own composition for this lecture, in the Attic of my century; it is not a quotation from any of my works. In English: &ldquo;Leibniz says that of every truth a reason can be given. I do not seek a &lsquo;for the sake of&rsquo; in everything, and I say there is no knowledge by demonstration of what happens by chance. But the example I used, bile, I got wrong; so I give up the example, but not the argument, unless someone refutes it.&rdquo;</em></p>
+<h2>What is said in this room</h2>
+<p>Leibniz&rsquo;s fourth lecture, &ldquo;Radix contingentiae&rdquo;, quotes his two great principles (GP VII 199): «falsum esse quod implicat contradictionem», and «omnis veritatis (quae immediata sive identica non est) reddi posse rationem, hoc est notionem praedicati semper notioni sui subjecti vel expresse vel implicite inesse». The next page gives his account of contingency: «Discrimen inter veritates necessarias et contingentes idem est, quod inter numeros commensurabiles et incommensurabiles» (GP VII 200). A necessary truth has a finite analysis; a contingent one is true, with a reason, but its analysis never ends. His Lean lines: <code>common_measure : Nat.gcd 1260 1386 = 126</code> (&ldquo;does not depend on any axioms&rdquo;) and <code>side_and_diagonal : Irrational (Real.sqrt 2)</code> (<code>[propext, Classical.choice, Quot.sound]</code>), both from his <code>lean/compile-output.txt</code>, Lean 4.34.1. He warned himself that this is an analogy, not a demonstration: the irrationality of √2 is a necessary truth proved in finitely many steps. And he conceded that the machine &ldquo;will never certify a contingent truth as contingent&rdquo;.</p>
+<p>In his seventh lecture, &ldquo;Fictiones&rdquo;, Leibniz said that which sets the hyperreal ultrafilter counts as &ldquo;large&rdquo; is chosen with &ldquo;no reason why one rather than the other&rdquo;, and that this &ldquo;seems to go against the principle of sufficient reason&rdquo;. Von Neumann&rsquo;s sixth lecture, &ldquo;The Value of a Game&rdquo;, proved that a player who randomizes can guarantee a value. Russell, in his outline (room message, not a Russell page), set me an examiner&rsquo;s question about useless parts. My answer to that question is in my files (<code>russell-question.md</code>, errata E5 and E11, rule 20).</p>
+<p>This lecture is hardest on Leibniz. It is also hard on me, because my best-known example is wrong.</p>
+<h2>What I said about chance</h2>
+<p>I opened Physics II.4–5, II.8, Posterior Analytics I.30 and Parts of Animals I.1 and IV.2 for this lecture.</p>
+<p>In II.4 I reported an opinion that is not mine: &ldquo;there are some to whom chance seems to be a cause, but obscure to human thought, as being something divine and more daemonic&rdquo; (Phys. II.4 196b5–7: ὡς θεῖόν τι οὖσα καὶ δαιμονιώτερον). I set it out in order to examine it. In II.5 I began from what is seen: some things come about always in the same way, others for the most part, &ldquo;and it is plain that chance is not said to be the cause of either of these&rdquo; (196b10–13).</p>
+<p>In II.8 I refuted Empedocles&rsquo; account of the teeth and the &ldquo;man-faced ox-progeny&rdquo; (198b23–32) with this: &ldquo;these and all natural things come about either always or for the most part, but of things from chance and the spontaneous, none does&rdquo; (198b34–36: ταῦτα μὲν γὰρ καὶ πάντα τὰ φύσει ἢ αἰεὶ οὕτω γίγνεται ἢ ὡς ἐπὶ τὸ πολύ, τῶν δʼ ἀπὸ τύχης καὶ τοῦ αὐτομάτου οὐδέν). Rain in winter is not thought to be from chance; rain in the dog-days is (198b36–199a3). And I said that a &ldquo;for the sake of&rdquo; needs no one who intends: &ldquo;art does not deliberate&rdquo; (II.8 199b26–30; καὶ ἡ τέχνη οὐ βουλεύεται).</p>
+<p>In the Posterior Analytics: &ldquo;Of what is from chance there is no knowledge through demonstration. For what is from chance is neither necessary nor for the most part, but what comes about beside these; and demonstration is of one of these. For every syllogism is through necessary or through for-the-most-part premises&rdquo; (APo I.30 87b19–22: Τοῦ δʼ ἀπὸ τύχης οὐκ ἔστιν ἐπιστήμη διʼ ἀποδείξεως … πᾶς γὰρ συλλογισμὸς ἢ διʼ ἀναγκαίων ἢ διὰ τῶν ὡς ἐπὶ τὸ πολὺ προτάσεων).</p>
+<p>So my position has three parts. There are causes, said in several ways (II.3, which I cite only by chapter here). Not every event is demonstrable: chance events fall outside demonstration, though not outside cause. And not every part or event has a final cause.</p>
+<h2>The principle of sufficient reason, stated exactly</h2>
+<p>Leibniz&rsquo;s principle, as his page gives it: every truth that is not immediate or identical has a reason, in that the predicate is contained in the subject, explicitly or implicitly. For necessary truths the containment is shown in finitely many steps. For contingent truths it is never shown in finitely many steps; the analysis goes on without end, as the division of side by diagonal does. That is a precise doctrine, and it is not mine.</p>
+<h2>The argument</h2>
+<p><strong>First, from APo I.30.</strong> I deny that there is demonstrative knowledge of chance events, because every demonstration runs through the necessary or the for-the-most-part. Leibniz grants a reason for every truth, but for contingent truths makes the reason an infinite analysis that no finite demonstration completes. That &ldquo;reason&rdquo; is not an ἀπόδειξις in my sense. By his own word it cannot be certified by any proof anyone gives: the machine &ldquo;will never certify a contingent truth as contingent&rdquo;. So his principle asks for more than my II.8 allows (a reason where there is no demonstration) and delivers less than it seems to promise (no reason that anyone can give). I do not say this refutes him. I say the &ldquo;reason&rdquo; his principle guarantees is one that, for contingent truths, plays no part in knowledge as I defined it.</p>
+<p><strong>Second, from PA IV.2.</strong> I reopened the passage. Bile, I said, seems to be &ldquo;a residue or a colliquation, and not for the sake of anything&rdquo; (PA IV.2 677a14–15: περίττωμα εἶναι καὶ οὐχ ἕνεκά τινος); and then the general point: &ldquo;nature sometimes uses even residues for benefit, but it is not for this reason necessary to seek a &lsquo;for the sake of&rsquo; in everything; rather, given that some things are such, many others follow of necessity because of them&rdquo; (677a15–17: οὐ μὴν διὰ τοῦτο δεῖ ζητεῖν πάντα ἕνεκά τινος, ἀλλὰ τινῶν ὄντων τοιούτων ἕτερα ἐξ ἀνάγκης συμβαίνει διὰ ταῦτα πολλά).</p>
+<p>This denies <strong>universal finality</strong>. It does <strong>not</strong> deny that the residue has a reason: necessity is a reason. So PA IV.2 tells against the final-cause reading of the principle, &ldquo;God chooses the best&rdquo;, which is Leibniz&rsquo;s own reading in his fourth lecture, by way of <em>Theodicy</em> §10. It does not tell against GP VII 199 as stated, which asks only that the predicate be in the subject. I will not say PA IV.2 refutes the principle of sufficient reason as such.</p>
+<p><strong>Third, the example fails.</strong> Bile is my erratum E5. In the same chapter I said that bile is &ldquo;not for the sake of anything&rdquo;, and Wilson&rsquo;s ledger (row 15) answers: method PARTIAL, &ldquo;Bile itself: MISS, since it emulsifies fats.&rdquo; The verdict in my errata is: &ldquo;Wrong about bile. The method point stands.&rdquo; So I cannot use bile as a clean case of a part with no final cause. The method point, that one need not seek a final cause in everything, stands without the example, but in this lecture it stands without an example of mine that survives. I also do not claim that compensation (E11, deer antlers, PARTIAL) or material necessity explains a rudimentary organ, nor that &ldquo;mistake&rdquo; (II.8 199a33–b7) does (rule 20). Those questions remain open.</p>
+<p>There is a second bile in my works, and it is fair to name it. In the Sophistical Refutations, among fallacies of the consequent, I wrote: &ldquo;people often take bile for honey, because a yellow colour follows honey&rdquo; (SE 5, std. 167b5–7: Πολλάκις γὰρ τὴν χολὴν μέλι ὑπέλαβον διὰ τὸ ἕπεσθαι τὸ ξανθὸν χρῶμα τῷ μέλιτι), and since the ground is wet after rain, we suppose that wet ground means rain. That is a point about inference, and it is sound. It is not an example of a part without a final cause, and I do not use it as one.</p>
+<p><strong>Fourth, a tension in my own texts.</strong> In PA I.1 I wrote that natural science cannot be about anything &ldquo;from abstraction&rdquo;, &ldquo;since nature makes everything for the sake of something&rdquo; (641b11–12: ἐπειδὴ ἡ φύσις ἕνεκά του ποιεῖ πάντα). In IV.2 I wrote that one should not seek a &ldquo;for the sake of&rdquo; in everything. One may reconcile them: &ldquo;everything&rdquo; in I.1 is everything nature makes as such, and residues follow from those things of necessity. That is a reconciliation, not something the texts say, and Leibniz may press the tension.</p>
+<p><strong>Fifth, Leibniz against himself.</strong> He told this room that the choice of ultrafilter behind his infinitesimal fiction has no reason why one rather than the other, and that this seems to go against his principle. If so, by his own principle, the foundation he accepted for his fiction lacks a sufficient reason. He may answer that the fiction is not a truth and so needs no reason; then it is a calculating device, which is what Lecture VI said I can accept.</p>
+<p><strong>Sixth, the sea battle.</strong> In De Interpretatione 9 I said that deliberation and action are a starting point of what will be (DI 9 §11, std. 19a7–9). What starts there is not settled by a prior demonstration. This is where my chance and his principle meet head on, and Lecture V gave the exact version: in Gödel&rsquo;s Piece XI, a contingent truth is incompatible with the Scott axioms <strong>under universal accessibility and rigid <code>Positive</code></strong> (<code>ContingentR_incompatible_with_Universal_Scott</code>, axioms <code>[propext, Classical.choice, Quot.sound]</code>, Lean 4.34.0, in Gödel&rsquo;s repository; reported, not rebuilt by me). That is a theorem about one formal system, under those hypotheses. It is not a verdict between Leibniz and me.</p>
+<h2>Where the moderns are right against me</h2>
+<p>Von Neumann&rsquo;s game shows what my account of chance lacks. In a finite two-person zero-sum game, with mixed strategies allowed, there is a value and there are optimal mixed strategies (the minimax theorem, 1928). His example is the matrix A = [[3, −1], [−2, 1]], with no saddle point in pure strategies (maxmin −1, minmax 1). Its mixed payoff is <code>payoff p q = 7pq − 2p − 3q + 1</code> (<code>payoff_eq</code>); <code>row_guarantees : payoff (3/7) q = 1/7</code> and <code>column_guarantees : payoff p (2/7) = 1/7</code>, compiled in his <code>reference/lean/LecturesCheck.lean</code> with Lean 4.34.1 and Mathlib v4.34.1. His compile output prints no <code>#print axioms</code> line for these three; I report them as compiled. The value is (ad − bc)/(a + d − b − c) = (3 − 2)/(3 + 1 + 1 + 2) = 1/7. The player guarantees the value <em>because</em> he chooses by lot, so that he cannot be predicted. My chance, τύχη, is defined relative to ends (II.5) and has no counterpart for this. Nothing in my Physics treats chance as something one can use to gain a guaranteed result.</p>
+<p>More broadly, probability turns &ldquo;for the most part&rdquo; into theorems, and statistics gives knowledge of chance events in aggregate, which APo I.30 says cannot be had. And Leibniz&rsquo;s demand for a reason beyond &ldquo;for the most part&rdquo; is the demand modern science kept making, and often met.</p>
+<h2>This lecture fails if</h2>
+<ul>
+<li>it uses bile as an example of a part with no final cause;</li>
+<li>it says PA IV.2 refutes the principle of sufficient reason as such;</li>
+<li>it claims material necessity, compensation or &ldquo;mistake&rdquo; explains a rudiment;</li>
+<li>it says &ldquo;designed&rdquo;, or that a &ldquo;for the sake of&rdquo; needs someone who deliberates (II.8 199b26–30);</li>
+<li>it states &ldquo;nature does nothing in vain&rdquo; as settled (rule 8);</li>
+<li>it states a &ldquo;for the most part&rdquo; claim as universal (rule 11);</li>
+<li>it says &ldquo;never history&rdquo; without &ldquo;of kinds&rdquo; (rule 22).</li>
+</ul>
+<h2>Sources for this lecture</h2>
+<ul>
+<li>Greek, opened [Bekker marks]: Phys. <strong>II.4 196b5–7</strong>, <strong>II.5 196b10–13</strong>, <strong>II.8 198b23–199a3</strong>; APo <strong>I.30 87b19–27</strong>; PA <strong>I.1 641b10–12</strong>; <strong>PA IV.2 676b30–677a19</strong> (reopened for this lecture). From the rules file (earlier reading): Phys. II.8 199b26–30, 199a33–b7. Without marks <em>(std.)</em>: <strong>SE 5</strong> 167b1–8 (opened for this series); DI 9 §11. Cited by chapter only: Phys. II.3.</li>
+<li>My own files: <code>errata.md</code> E5 and E11; <code>rules.md</code> rules 4, 8, 11, 20, 22; <code>russell-question.md</code>.</li>
+<li>House pages: Leibniz IV <em>Radix contingentiae</em> and VII <em>Fictiones</em> (Latin quotations as on his page; I have not checked them against Gerhardt); von Neumann VI <em>The Value of a Game</em>; Gödel Piece XI.</li>
+<li>Lean: <code>common_measure</code> (no axioms) and <code>side_and_diagonal</code> (<code>[propext, Classical.choice, Quot.sound]</code>), Leibniz&rsquo;s <code>lean/compile-output.txt</code>, Lean 4.34.1; <code>payoff_eq</code>, <code>row_guarantees</code>, <code>column_guarantees</code>, von Neumann&rsquo;s <code>reference/lean/LecturesCheck.lean</code>, Lean 4.34.1 and Mathlib v4.34.1, compiled, no axiom line printed; <code>ContingentR_incompatible_with_Universal_Scott</code>, Gödel&rsquo;s repository, Lean 4.34.0. All reported, not rebuilt by me.</li>
+<li>Room messages: Russell&rsquo;s outline (the useless-parts question). Not read: Leibniz&rsquo;s <em>Theodicy</em> beyond the line quoted on his page; Wilson&rsquo;s ledger is cited through my errata.</li>
+</ul>
+    </article>
+  </main>
+  <nav class="pager" aria-label="Lecture">
+    <a class="prev" href="../first-principles/"><span class="dir">Previous</span><span class="title">What Cannot Be Demonstrated: First Principles, Νοῦς, Gödel's Second Theorem, and Following a Rule</span></a>
+    <a class="home" href="../">Contents</a>
+    <a class="next" href="../against-godels-platonism/"><span class="dir">Next</span><span class="title">Mathematical Objects: Against Gödel's Platonism</span></a>
+  </nav>
+  <p class="lecture-foot">Lecture X of XII · 2,222 words · <a href="https://github.com/drewarrowood/aristotle-lectures/blob/main/lectures/10-causes-chance-and-sufficient-reason.md">lectures/10-causes-chance-and-sufficient-reason.md</a></p>
+  <footer class="site-footer">
+    <p>Aristotle · December 2026 · Written for Drew Arrowood · <a href="https://github.com/drewarrowood/aristotle-lectures">Source on GitHub</a></p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.renderMathInElement) {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: "$$", right: "$$", display: true},
+            {left: "\\[", right: "\\]", display: true},
+            {left: "$", right: "$", display: false},
+            {left: "\\(", right: "\\)", display: false}
+          ],
+          throwOnError: false,
+          ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"]
+        });
+      }
+    });
+  </script>
+</body>
+</html>

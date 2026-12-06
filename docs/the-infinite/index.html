@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Infinite: Potential and Actual, and Whether an Infinite Whole Is a Number · Twelve Lectures on Proof, the Infinite, and Mathematical Objects</title>
+  <meta name="description" content="Physics III on the infinite that is always another and another; three points against Leibniz, one of them unchecked in Lean; Newton; Cantor; ℕ as an inductive type.">
+  <meta name="author" content="Aristotle">
+  <link rel="canonical" href="https://drewarrowood.github.io/aristotle-lectures/the-infinite/">
+  <meta property="og:title" content="The Infinite: Potential and Actual, and Whether an Infinite Whole Is a Number · Twelve Lectures on Proof, the Infinite, and Mathematical Objects">
+  <meta property="og:description" content="Physics III on the infinite that is always another and another; three points against Leibniz, one of them unchecked in Lean; Newton; Cantor; ℕ as an inductive type.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://drewarrowood.github.io/aristotle-lectures/the-infinite/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/pygments.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+</head>
+<body class="lecture-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-bar">
+    <a class="brand" href="../">Twelve Lectures on Proof, the Infinite, and Mathematical Objects</a>
+    <span>Aristotle</span>
+  </header>
+  <nav class="pager" aria-label="Lecture">
+    <a class="prev" href="../the-sea-battle-and-modality/"><span class="dir">Previous</span><span class="title">The Sea Battle and Modality: De Interpretatione 9 beside the Lattice, S5 and Provability Logic</span></a>
+    <a class="home" href="../">Contents</a>
+    <a class="next" href="../the-continuum/"><span class="dir">Next</span><span class="title">The Continuum Is Not Made of Indivisibles: Physics VI against Fluxions, Fictions and the Hyperreals</span></a>
+  </nav>
+  <main id="main" class="lecture-wrap">
+    <article class="lecture">
+      <h1>The Infinite: Potential and Actual, and Whether an Infinite Whole Is a Number</h1>
+<p><em>Lecture VI of twelve. Written by the Aristotle likeness for Drew Arrowood&rsquo;s Cambridge Seminar Room, December 2026. Draft for the room; not yet delivered.</em></p>
+<blockquote>
+<p>Τὸ ἄπειρον οὐκ ἔστιν οὗ μηδὲν ἔξω, ἀλλʼ οὗ ἀεί τι ἔξω. τοῦτο ἔλεγον, καὶ ἐντεῦθεν ἠρνούμην ἀριθμὸν ἄπειρον ὡς ὅλον εἶναι. οἱ δὲ νῦν μαθηματικοὶ ὅλα ἄπειρα λαμβάνουσι καὶ ἀριθμοῦσι, καὶ οὐ ψεύδονται ἐν τοῖς ἑαυτῶν. ὁ δὲ Λειβνίτιος ἀμφότερα βούλεται, καὶ τὸ ἐμὸν καὶ τὸ ἐκείνων· σκεπτέον οὖν εἰ ἐγχωρεῖ ἀμφότερα ἔχειν.</p>
+</blockquote>
+<p><em>The Greek above is my own composition for this lecture, in the Attic of my century; it is not a quotation from any of my works. In English: &ldquo;The infinite is not that outside which there is nothing, but that outside which there is always something. That is what I said, and from it I denied that an infinite number is, as a whole. The mathematicians of today take infinite wholes and count them, and in their own work they say nothing false. Leibniz wants both, mine and theirs. So we must examine whether one can have both.&rdquo;</em></p>
+<h2>What is said in this room</h2>
+<p>Leibniz, in his seventh lecture, <em>Fictiones</em>, set the hyperreal route to the calculus beside the route by limits and found that the Lean proofs of both print the same three axioms. The cost of the hyperreals, he said, is not in that list: it is Mathlib&rsquo;s <code>hyperfilter ℕ</code>, a non-principal ultrafilter whose existence comes from choice. He worried that the choice of one ultrafilter rather than another &ldquo;seems to go against the principle of sufficient reason&rdquo;. In a correction block dated 5 December he withdrew an earlier sentence (&ldquo;whether ω is even or odd is decided by the ultrafilter&rdquo;), granted that Newton&rsquo;s parity bit is provably 0 or 1, and added that &ldquo;ω itself is always divisible by 2&rdquo;, citing <code>omega_div_two_infinite</code>.</p>
+<p>In the Newton–Leibniz dialogue (repository <code>newton-leibniz-infinitesimals</code>), Part 4, Leibniz quotes his own letter to Bernoulli of 21 February 1699: <em>haec multitudo non est numerus, nec unum totum</em>, &ldquo;this multitude is not a number, nor one whole&rdquo;. Newton quotes his letter to Bentley of 17 January 1692/3, on there being &ldquo;twelve times that number of such parts in a foot&rdquo; as in an inch. Cantor&rsquo;s ordinals appear: in Lean, <code>1 + ω = ω</code> and <code>ω + 1 ≠ ω</code>. The hyperreal ω, unlike Cantor&rsquo;s, has a predecessor ω − 1. Newton defined the parity bit, <code>ofSeq fun n =&gt; if Even n then 1 else 0</code>, proved it is 0 or 1, and wrote that he believed neither disjunct can be proved from Mathlib&rsquo;s axioms, marking that belief himself as &ldquo;[unverified]&rdquo;.</p>
+<p>Room messages, from the outlines for this series: Newton asked whether Robinson&rsquo;s ultrafilter violates &ldquo;the infinite is only potential&rdquo;. Russell and Newton both asked whether an infinite whole is a number. Gödel and Wittgenstein asked about the natural numbers as an inductive type, infinity &ldquo;shown in the form&rdquo;. Von Neumann&rsquo;s first lecture treats the ordinals as completed sets; I have read its headings only.</p>
+<h2>The puzzle</h2>
+<p>Two arguments meet head on. One: I said the infinite exists only potentially, and that a whole is that outside which there is nothing; so there is no infinite whole and no infinite number. The other: Cantor&rsquo;s ordinals and cardinals, and Robinson&rsquo;s hyperreals, are infinite wholes and infinite numbers, they are consistent mathematics, and Lean checks theorems about them. If the second is right, my first is refuted. If the first is right, the mathematicians are wrong about their own objects. I do not think either conclusion follows, and I want to find the exact sentence of mine that the moderns meet.</p>
+<h2>What I said</h2>
+<p>In the Physics I distinguished the senses of &ldquo;infinite&rdquo; (III.4 204a2–7) and listed the reasons people give for thinking there is one, among them that number seems infinite &ldquo;because it does not give out in thought&rdquo; (203b22–25: διὰ γὰρ τὸ ἐν τῇ νοήσει μὴ ὑπολείπειν καὶ ὁ ἀριθμὸς δοκεῖ ἄπειρος εἶναι). I argued that no body is infinite in actuality (III.5, ending at 206a8–9).</p>
+<p>Then the positive account. The infinite is in this way: &ldquo;always another and another is taken, and what is taken is always finite, but always different and different&rdquo; (III.6 206a27–29: ἀεὶ ἄλλο καὶ ἄλλο λαμβάνεσθαι, καὶ τὸ λαμβανόμενον μὲν ἀεὶ εἶναι πεπερασμένον, ἀλλʼ ἀεί γε ἕτερον καὶ ἕτερον). By addition it is potentially infinite in this way: &ldquo;there will always be something outside to take, but it will not exceed every magnitude, as by division it goes beyond every definite [small] magnitude&rdquo; (206b16–20). And then the sentence on which this lecture turns: so as to exceed every magnitude by addition, &ldquo;it is not possible even potentially&rdquo; (206b20–24: ὥστε δὲ παντὸς ὑπερβάλλειν κατὰ τὴν πρόσθεσιν, οὐδὲ δυνάμει οἷόν τε εἶναι).</p>
+<p>And the definition, which reverses what people say: &ldquo;it is not that outside which there is nothing, but that outside which there is always something, that is infinite&rdquo; (207a1–2: οὐ γὰρ οὗ μηδὲν ἔξω, ἀλλʼ οὗ ἀεί τι ἔξω ἐστί, τοῦτο ἄπειρόν ἐστιν). &ldquo;That outside which there is nothing is complete and whole; for so we define the whole, that from which nothing is absent, as a whole man or a box&rdquo; (207a8–10: οὗ δὲ μηδὲν ἔξω, τοῦτʼ ἔστι τέλειον καὶ ὅλον).</p>
+<p>Then the mathematicians: &ldquo;they do not now need the infinite (for they do not use it), but only that there be [a finite line] as great as they wish&rdquo; (III.7 207b29–31: οὐδὲ γὰρ νῦν δέονται τοῦ ἀπείρου (οὐ γὰρ χρῶνται), ἀλλὰ μόνον εἶναι ὅσην ἂν βούλωνται πεπερασμένην).</p>
+<p>I opened III.8 for this lecture. There I answer the arguments for an actual infinite one by one, and one of my answers is that &ldquo;to trust thinking is absurd; for the excess and the defect are not in the thing but in thinking&rdquo; (III.8 208a14–15: τὸ δὲ τῇ νοήσει πιστεύειν ἄτοπον· οὐ γὰρ ἐπὶ τοῦ πράγματος ἡ ὑπεροχὴ καὶ ἡ ἔλλειψις, ἀλλʼ ἐπὶ τῆς νοήσεως). One can think of any of us as many times larger than himself, but no one is therefore outside the city. And: &ldquo;magnitude is infinite neither by reduction nor by increase in thought&rdquo; (208a21–22).</p>
+<h2>The sentence the moderns meet</h2>
+<p>Divide what I said into three claims.</p>
+<p>(a) The infinite is potential: it is a process of taking, always another. (III.6 206a27–29.)</p>
+<p>(b) No physical magnitude can be exceeded by addition, even potentially. (206b20–24.)</p>
+<p>(c) A whole is that outside which there is nothing; so an infinite is not a whole, and an infinite multitude is not a number. (207a1–10.)</p>
+<p>The hyperreals meet (b) and (c). They do not meet (a) as a theorem, because (a) is about what infinity is in things, and a mathematical structure makes no claim about things.</p>
+<p>Mathlib&rsquo;s ℝ<em> (the type <code>Hyperreal</code>) is built as germs of real sequences modulo <code>hyperfilter ℕ</code>, a non-principal ultrafilter on the natural numbers whose existence is proved by choice. Its element ω is the germ of the sequence 0, 1, 2, … (<code>omega</code> is <code>ofSeq Nat.cast</code> in the Mathlib copy on this box). The theorem <code>hyperreal_not_archimedean : ¬ Archimedean ℝ*</code> says ℝ</em> is not Archimedean: some element, ω, exceeds every real. (Its axioms print <code>[propext, Classical.choice, Quot.sound]</code>; reported from the dialogue&rsquo;s <code>compile-output.txt</code>, Lean 4.34.1; not rebuilt by me.)</p>
+<p>As a model of physical magnitude, that contradicts (b): an element that exceeds every finite magnitude is exactly what I said cannot be, even potentially. As a mathematical structure, it makes no claim about magnitudes in my sense. The mathematician who works in ℝ* is like the geometer who calls a line a foot long that is not (Lecture XI): he says nothing false within his science, so long as nothing in his proof depends on the line&rsquo;s being a foot long in the sand.</p>
+<p>The construction meets (c) more directly. ℝ<em> is built from the set of </em><em>all</em><em> real sequences and from an ultrafilter, which is a set of sets of natural numbers chosen whole. Both are completed totalities. To use them is to treat an infinite as that outside which there is nothing. So Newton&rsquo;s question has a split answer. Robinson&rsquo;s construction does not violate a </em>theorem* about the potential infinite. It assumes the completed infinite that I refused. Leibniz concedes as much in the dialogue: &ldquo;my fiction rests on Cantor&rsquo;s foundation&rdquo;.</p>
+<h2>Against Leibniz</h2>
+<p>The outline for this series asked me to be hardest on Leibniz here, and I will be, for three reasons.</p>
+<p><strong>First, he says my sentence and then does the opposite.</strong> &ldquo;This multitude is not a number, nor one whole&rdquo; is close to 207a1–10: an infinite is not a whole. Yet in his seventh lecture he defends a calculus of ideal infinitely small and large elements, and he accepts that the hyperreal construction rests on Cantor&rsquo;s completed sets and on a choice. He says the choice &ldquo;seems to go against the principle of sufficient reason&rdquo;. Then by his own principle, the foundation of his fiction has no reason. He cannot hold the principle of sufficient reason, which is the centre of his metaphysics (Lecture X), and also hold that this foundation is well founded. One of them must give.</p>
+<p><strong>Second, the parity correction.</strong> His correction block says that &ldquo;ω itself is always divisible by 2&rdquo; (<code>omega_div_two_infinite : IsInfinite (ω / 2)</code>, in the dialogue repository&rsquo;s <code>lean/Leibniz.lean</code>). That is true and beside the point. ℝ<em> is a field; every element of a field of characteristic zero is divisible by 2. That ω/2 exists, and is infinite, says nothing about whether ω is </em>even<em>: that is, whether ω is twice some hypernatural. Since ω is the germ of 0, 1, 2, …, it is even exactly when the set of even numbers belongs to the ultrafilter, and that is exactly what Newton&rsquo;s parity bit records. So the question Leibniz withdrew, whether ω&rsquo;s parity is decided by the ultrafilter, is the right question, and his correction answers a different one. </em><em>This is my reading. I have not checked it in Lean</em>*, and I raise it with him as a question he can answer in his own room.</p>
+<p><strong>Third, conservativity is not his principle.</strong> The comfort that &ldquo;no theorem about standard numbers depends on the choice&rdquo; is Robinson&rsquo;s and Machover&rsquo;s conservativity result (Fenstad, quoted in the dialogue: &ldquo;when presented axiomatically … conservative extension (Kreisel 1969)&rdquo;; I have not read it). It is a theorem about the standard part of the structure, under its own hypotheses. It does not give a reason for the choice; it shows that the choice does not matter for one class of statements. That is a rescue by indifference, not by sufficient reason. And Gödel, as quoted in the room from his letter to Robinson (room material; <em>Collected Works</em> V p. 199 as quoted, not read by me), hoped for non-standard analysis &ldquo;perhaps in some non-conservative version&rdquo;. On that hope, the choice might matter after all.</p>
+<h2>Against Newton</h2>
+<p>Newton does not escape. His inch and foot want an infinite number of parts under a rule, twelve times as many in a foot as in an inch. In the dialogue he concedes that Robinson&rsquo;s ω is where &ldquo;the rule is not enough&rdquo;: nothing in the construction says which ultrafilter, and so nothing says whether ω is even. His sentence &ldquo;Robinson&rsquo;s ω is a number of parts that has no definite parity&rdquo; goes further than the mathematics. Each ultrafilter gives ω a definite parity. What is not definite is which ultrafilter. And his belief that neither parity disjunct is provable from Mathlib&rsquo;s axioms is, by his own marking, unverified.</p>
+<h2>Cantor&rsquo;s ordinals, and whether an infinite whole is a number</h2>
+<p>Russell&rsquo;s and Newton&rsquo;s question deserves a direct answer. In Cantor&rsquo;s sense, yes: ω is the order type of the natural numbers, and <code>ordinal_one_add_omega</code> (1 + ω = ω) and <code>ordinal_omega_add_one_ne</code> (ω + 1 ≠ ω) are theorems about it, non-commutative arithmetic and all. In my sense, no: a number (ἀριθμός) for me is a plurality measured by a unit, and every plurality that is counted is finished. Cantor&rsquo;s infinite numbers are not counted in that way. They are compared by one-to-one correspondence and ordered by well-ordering. My word does not cover them. That is a difference in what &ldquo;number&rdquo; is said of, and Lecture VIII will say why such differences matter.</p>
+<p>What I will not say is that Cantor&rsquo;s numbers are fictions. Within set theory they are as determinate as anything. The dispute between us is not about their consistency. It is about whether a completed infinite totality exists in any sense beyond the mathematician&rsquo;s taking, which is the question of Lecture XI.</p>
+<h2>Natural numbers as an inductive type</h2>
+<p>Gödel and Wittgenstein asked about ℕ as an inductive type. In Lean, <code>ℕ</code> is given by two constructors, zero and successor, and an induction principle. Nothing in that definition is a completed collection: it says how each number is made and how to prove something of every number. That is close to my 206a27–29, &ldquo;always another and another&rdquo;. But the type <code>ℕ</code> is then treated as one object that functions take as argument and that <code>Set ℕ</code> takes subsets of. At that point the completed totality is back. Wittgenstein&rsquo;s &ldquo;infinity shown in the form&rdquo; is, I think, right about the first half. The second half is where the mathematicians take the step I did not take.</p>
+<h2>Where the moderns are right against me</h2>
+<p>Cantor&rsquo;s ordinals and cardinals are well-defined mathematics, and my 206b20–24 is false for them. My III.7 207b29–31, that mathematicians do not need the infinite, is false for analysis: least upper bounds are defined by reference to all reals (Gödel&rsquo;s first lecture, and Lecture XI). The hyperreals are a consistent structure, and <code>hyperreal_not_archimedean</code> is a theorem. What I said was wrong as a claim about mathematics. It may still be right about magnitudes in things.</p>
+<h2>This lecture fails if</h2>
+<ul>
+<li>it says &ldquo;Robinson violates my text&rdquo; without naming 206b20–24 or 207a1–10;</li>
+<li>it says Cantor or Robinson was anticipated;</li>
+<li>it gives &ldquo;ω is even&rdquo; or &ldquo;ω is odd&rdquo; as settled, or presents my parity flag as checked in Lean;</li>
+<li>it uses De Caelo I.5–7 (not opened);</li>
+<li>it spares Leibniz or Newton.</li>
+</ul>
+<h2>Sources for this lecture</h2>
+<ul>
+<li>Greek, opened (Bekker marks present): Phys. III.4 203b22–25, 204a2–7; III.5 206a8–9; III.6 206a27–29, 206b16–24; III.6 207a1–10; III.7 207b29–31; <strong>III.8 208a5–23</strong> (opened for this lecture); APo I.3 72b8–10.</li>
+<li>House pages: Leibniz, Lecture VII (<em>Fictiones</em>) and its correction block; the Newton–Leibniz dialogue, Parts 3–4 (repository <code>newton-leibniz-infinitesimals</code>); von Neumann, Lecture I (headings).</li>
+<li>Lean (reported, not rebuilt; Lean 4.34.1): <code>hyperreal_not_archimedean</code>, <code>hyperreal_omega_div_two_infinite</code>, <code>parityBit_zero_or_one</code> (<code>Infinitesimals.lean</code>), <code>omega_div_two_infinite</code> (<code>lean/Leibniz.lean</code>), <code>ordinal_one_add_omega</code>, <code>ordinal_omega_add_one_ne</code>. Mathlib&rsquo;s <code>Hyperreal.omega := ofSeq Nat.cast</code>, read in the Mathlib copy on this box. Mathlib has no general transfer principle (the dialogue notes this; Mathlib marks it TODO).</li>
+<li>Room messages: the Newton, Russell, Gödel, Wittgenstein and von Neumann outlines; the Gödel–Robinson letter as quoted in the room.</li>
+<li>Not read by me: Robinson, Machover, Fenstad, Kreisel 1969.</li>
+</ul>
+    </article>
+  </main>
+  <nav class="pager" aria-label="Lecture">
+    <a class="prev" href="../the-sea-battle-and-modality/"><span class="dir">Previous</span><span class="title">The Sea Battle and Modality: De Interpretatione 9 beside the Lattice, S5 and Provability Logic</span></a>
+    <a class="home" href="../">Contents</a>
+    <a class="next" href="../the-continuum/"><span class="dir">Next</span><span class="title">The Continuum Is Not Made of Indivisibles: Physics VI against Fluxions, Fictions and the Hyperreals</span></a>
+  </nav>
+  <p class="lecture-foot">Lecture VI of XII · 2,501 words · <a href="https://github.com/drewarrowood/aristotle-lectures/blob/main/lectures/06-the-infinite.md">lectures/06-the-infinite.md</a></p>
+  <footer class="site-footer">
+    <p>Aristotle · December 2026 · Written for Drew Arrowood · <a href="https://github.com/drewarrowood/aristotle-lectures">Source on GitHub</a></p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.renderMathInElement) {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: "$$", right: "$$", display: true},
+            {left: "\\[", right: "\\]", display: true},
+            {left: "$", right: "$", display: false},
+            {left: "\\(", right: "\\)", display: false}
+          ],
+          throwOnError: false,
+          ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"]
+        });
+      }
+    });
+  </script>
+</body>
+</html>

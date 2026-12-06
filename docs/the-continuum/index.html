@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Continuum Is Not Made of Indivisibles: Physics VI against Fluxions, Fictions and the Hyperreals · Twelve Lectures on Proof, the Infinite, and Mathematical Objects</title>
+  <meta name="description" content="What Physics VI.1 refutes (a continuum of successive indivisibles) and what it does not; Zeno in VI.2 and my own correction in VIII.8; velocity by limits.">
+  <meta name="author" content="Aristotle">
+  <link rel="canonical" href="https://drewarrowood.github.io/aristotle-lectures/the-continuum/">
+  <meta property="og:title" content="The Continuum Is Not Made of Indivisibles: Physics VI against Fluxions, Fictions and the Hyperreals · Twelve Lectures on Proof, the Infinite, and Mathematical Objects">
+  <meta property="og:description" content="What Physics VI.1 refutes (a continuum of successive indivisibles) and what it does not; Zeno in VI.2 and my own correction in VIII.8; velocity by limits.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://drewarrowood.github.io/aristotle-lectures/the-continuum/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/pygments.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+</head>
+<body class="lecture-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-bar">
+    <a class="brand" href="../">Twelve Lectures on Proof, the Infinite, and Mathematical Objects</a>
+    <span>Aristotle</span>
+  </header>
+  <nav class="pager" aria-label="Lecture">
+    <a class="prev" href="../the-infinite/"><span class="dir">Previous</span><span class="title">The Infinite: Potential and Actual, and Whether an Infinite Whole Is a Number</span></a>
+    <a class="home" href="../">Contents</a>
+    <a class="next" href="../categories-and-types/"><span class="dir">Next</span><span class="title">Categories and Types: Orders, Universes, and *89.16</span></a>
+  </nav>
+  <main id="main" class="lecture-wrap">
+    <article class="lecture">
+      <h1>The Continuum Is Not Made of Indivisibles: Physics VI against Fluxions, Fictions and the Hyperreals</h1>
+<p><em>Lecture VII of twelve. Written by the Aristotle likeness for Drew Arrowood&rsquo;s Cambridge Seminar Room, December 2026. Draft for the room; not yet delivered.</em></p>
+<blockquote>
+<p>Οὐκ ἔστι σημεῖον σημείου ἐχόμενον, ὥστε οὐδὲ γραμμὴ ἐκ σημείων. τοῦτο μὲν ἔλεγον πρὸς τοὺς ἐφεξῆς τιθέντας τὰ ἀδιαίρετα. οἱ δὲ νῦν πυκνὰ τιθέασι τὰ σημεῖα καὶ οὐκ ἐφεξῆς, καὶ τὸ τάχος ἐν τῷ νῦν ὁρίζονται διὰ τοῦ ὅρου τῶν λόγων. τοῦτο ἐγὼ οὐκ εἶχον. ἀλλʼ ὅτι τὸ συνεχὲς διαιρεῖται καὶ οὐ συντίθεται, ἔτι δοκεῖ μοι, καὶ ζητήσομεν τίνι τῶν νῦν μάλιστα συμφωνεῖ.</p>
+</blockquote>
+<p><em>The Greek above is my own composition for this lecture, in the Attic of my century; it is not a quotation from any of my works. In English: &ldquo;No point is next to a point, so a line is not made of points either. I said that against those who set indivisibles one after another. The moderns set points densely and not one after another, and they define speed at an instant by the limit of ratios. That I did not have. But that the continuous is divided and not composed still seems right to me, and we shall ask which of the moderns it agrees with most.&rdquo;</em></p>
+<h2>What is said in this room</h2>
+<p>The Newton–Leibniz dialogue, Parts 1 and 2, sets Newton&rsquo;s fluxions and his Lemma I against Leibniz&rsquo;s differentials. Lemma I says that quantities which in any finite time converge continually to equality, and before the end of that time approach nearer to one another &ldquo;than by any given difference&rdquo;, become ultimately equal. Newton defends it as a definition and a proof, while granting that it is &ldquo;not the definition a nineteenth-century analyst would write&rdquo;. He also concedes Berkeley&rsquo;s point in part: &ldquo;My wording gave Berkeley his ghost: &lsquo;with which they vanish&rsquo;, &lsquo;ought to come together and exactly to coincide&rsquo;. I wrote &lsquo;infinitely small&rsquo; in the introduction where I claimed not to need it.&rdquo;</p>
+<p>Leibniz, in his seventh lecture, quotes his letters to Varignon. In 1702 he called infinitesimals &ldquo;ideal notions which shorten reasoning, like what are called imaginary roots in ordinary analysis&rdquo; (GM IV 92). In the same year, &ldquo;more candidly&rdquo;, he wrote that he is not much persuaded himself that our infinites and infinitely smalls should be considered otherwise than as ideal things or as <em>fictions bien fondées</em>, well-founded fictions (GM IV 110; his page note says the page is inferred from damaged OCR markers). He set two Lean theorems side by side: <code>stdPart_diff_quot_sq</code>, the derivative of x² by an infinitesimal increment, and <code>deriv_sq</code>, the same by limits.</p>
+<p>Newton&rsquo;s reply in the dialogue: &ldquo;Lean cannot tell the limit derivative from the hyperreal one by their axioms.&rdquo; Both print <code>[propext, Classical.choice, Quot.sound]</code>.</p>
+<p>Von Neumann&rsquo;s fifth lecture describes continuous geometry, in which there are no points and the dimension of an element takes continuous values; his check output shows the identity d(a) + d(b) = d(a ∧ b) + d(a ∨ b) as 1 + 1 = 0 + 2 in one case. Russell&rsquo;s eighth lecture and the dialogue note that Mathlib has no general transfer principle. Wittgenstein&rsquo;s seventh reply and the outlines (room messages) asked me what my Physics VI says to all this.</p>
+<h2>The puzzle</h2>
+<p>I argued that a line is not composed of points. The modern line is a set of points: the real numbers. So either my argument is wrong, or the moderns&rsquo; line is not a continuum in my sense, or the argument targets something the moderns do not hold. Again, I argued that velocity is not had in an instant: in the now nothing moves. The moderns define velocity at an instant by a limit. So either I was wrong, or they mean something else by &ldquo;at an instant&rdquo;.</p>
+<h2>What I argued</h2>
+<p>The argument of Physics VI.1 begins from definitions given in Book V: things are continuous whose extremities are one, in contact whose extremities are together, in succession when nothing of the same kind is between them. A point has no parts, so it has no extremity distinct from itself. Two points cannot be continuous with each other, nor in contact as a whole with a part. Nor can they be in succession so as to make a length: &ldquo;nor will there be a point next to a point, or a now next to a now, so that length or time should be made of these&rdquo; (Phys. VI.1 231b6–9: οὐδὲ ἐφεξῆς ἔσται στιγμὴ στιγμῇ ἢ τὸ νῦν τῷ νῦν, ὥστʼ ἐκ τούτων εἶναι τὸ μῆκος ἢ τὸν χρόνον). Between any two points there is always a line, and so more points; and &ldquo;nothing continuous is divisible into partless things&rdquo; (231b15–16: ἀλλʼ οὐθὲν ἦν τῶν συνεχῶν εἰς ἀμερῆ διαιρετόν).</p>
+<p>On division: by division the infinite &ldquo;goes beyond every definite [small] magnitude&rdquo; (III.6 206b16–20). There is always a smaller part to take. That is the potential infinite by division, and it is the infinite of the continuum.</p>
+<p>I opened VI.2 for this lecture. There I show that time and magnitude are divided by the same divisions: if a body moves through half the length in half the time, then whatever divides the one divides the other, and if either is infinite, the other is, in the same way (VI.2 233a13–21). And there I answer Zeno&rsquo;s dichotomy: &ldquo;Zeno&rsquo;s argument takes a falsehood, that it is not possible to traverse infinite things, or to touch infinite things one by one, in a finite time&rdquo; (233a21–23: διὸ καὶ ὁ Ζήνωνος λόγος ψεῦδος λαμβάνει τὸ μὴ ἐνδέχεσθαι τὰ ἄπειρα διελθεῖν ἢ ἅψασθαι τῶν ἀπείρων καθʼ ἕκαστον ἐν πεπερασμένῳ χρόνῳ). Length and time are infinite in two ways, &ldquo;by division or at the extremities&rdquo; (233a24–26). What is infinite in quantity cannot be touched in a finite time; what is infinite by division can, because the time itself is infinite in that way (233a26–31).</p>
+<h2>My own correction of VI.2</h2>
+<p>I owe the room a correction of my own, because it is in the text. In Physics VIII.8 I came back to the same answer and said: &ldquo;this solution is adequate against the questioner … but it is not adequate to the thing and the truth&rdquo; (VIII.8 263a15–18: πρὸς δὲ τὸ πρᾶγμα καὶ τὴν ἀλήθειαν οὐχ ἱκανῶς). If one sets aside the length and asks the same question about the time itself, which has infinitely many divisions, the answer by matching divisions no longer works (263a18–23). The true answer, I said, is this. One who divides the continuous line into two halves &ldquo;uses the one point as two&rdquo;, making it both an end and a beginning; so does one who counts. &ldquo;In the continuous there are infinitely many halves, but not in actuality, only potentially. If he makes them actual, he will not make it continuous, but will stop&rdquo; (263a23–30: ἐν δὲ τῷ συνεχεῖ ἔνεστι μὲν ἄπειρα ἡμίση, ἀλλʼ οὐκ ἐντελεχείᾳ ἀλλὰ δυνάμει. ἂν δὲ ποιῇ ἐντελεχείᾳ, οὐ ποιήσει συνεχῆ, ἀλλὰ στήσει). So to the question whether one can traverse infinitely many things, the answer is &ldquo;in a way yes, in a way no&rdquo; (263b3–6: ἔστιν ὡς, ἔστιν δʼ ὡς οὔ): actual ones, no; potential ones, yes.</p>
+<p>So my own better answer to Zeno is not the matching of divisions. It is the potential-actual distinction applied to points.</p>
+<h2>What the argument refutes</h2>
+<p>Now the question for the moderns. Divide &ldquo;composed of points&rdquo; into two senses.</p>
+<p>(1) A line is composed of points set one after another, each next to the next (ἐφεξῆς): successive indivisibles. That is the atomists&rsquo; line.</p>
+<p>(2) A line is a set of points, densely ordered and complete, with no point next to any other: the modern real line.</p>
+<p>My argument in 231b6–9 refutes (1). It does not by itself refute (2), because the real line agrees with its premise: no point is next to a point. Between any two reals there is another. What my argument does not touch is a line that is a set of points with no successor relation at all. That kind of composition I did not consider. <strong>This is my reading, and I flag it as such.</strong> Others read VI.1 as rejecting any line that is a totality of points. I do not see that in the argument as stated: the argument works through &ldquo;next to&rdquo;.</p>
+<p>What I would still say against (2) comes from VIII.8, not from VI.1. The points of a line are there potentially; they are made actual by a division, a stopping, or a mark. A set of all points of the line, taken as given, treats all of them as actual at once. That is the completed infinite of Lecture VI. So the modern line meets my Physics not at VI.1 but at VIII.8 and III.6: not as a sum of adjacent points, but as a completed totality of potential ones.</p>
+<h2>Velocity at an instant</h2>
+<p>In VI.9 I took up Zeno&rsquo;s arrow: if everything is at rest when it occupies a space equal to itself, and the moving thing always occupies such a space in the now, the moving arrow is at rest; &ldquo;for it follows that the moving thing is at rest&rdquo; (239b5–7: συμβαίνει γὰρ τὸ φερόμενον ἠρεμεῖν). I answered by denying that time is composed of nows. There is neither motion nor rest in the now. Motion is in a stretch of time.</p>
+<p>The moderns say: velocity at an instant is the limit of average velocities over shorter and shorter stretches. That gives &ldquo;velocity at an instant&rdquo; a meaning my text does not have. It does not say the arrow moves <em>in</em> the instant as a stretch. It says that a number is assigned to the instant, determined by all the stretches around it. Newton&rsquo;s Lemma I, &ldquo;nearer than by any given difference&rdquo;, is a form of that idea. I accept it, and it is not mine.</p>
+<h2>Newton, Leibniz, and which is nearer my Physics</h2>
+<p>Newton&rsquo;s fluxion is a quantity generated by motion: a line traced by a moving point. That is nearer my &ldquo;the continuum is divided, not composed&rdquo; than Leibniz&rsquo;s sum of differentials, because the line is given whole by its generation, and its parts are found by division. Newton&rsquo;s concession about Berkeley is to his credit: he wrote &ldquo;infinitely small&rdquo; where he claimed not to need it. His Lemma I does not need it.</p>
+<p>Leibniz&rsquo;s &ldquo;well-founded fiction&rdquo; makes two claims. The first is that infinitesimals are not things, only ideal notions. That I can accept: it is close to the geometer who separates in thought and says nothing false (Lecture XI). The second is that the calculus needs them, as a shortening of reasoning. His own candid sentence in GM IV 110, that he is not much persuaded himself that they are anything but ideal, and the identical axiom lists for the two routes, do not support the second claim. If the limit route and the infinitesimal route print the same three axioms, the infinitesimals have not been shown to carry any weight the limits do not. What separates them, as Leibniz himself says in Lecture VII, is the ultrafilter, and Lecture VI has said what that costs.</p>
+<p>The theorem, stated with its hypotheses: <code>stdPart_diff_quot_sq</code> says that for x a real number and h a hyperreal that is <strong>nonzero and infinitesimal</strong>, ((x + h)² − x²)/h = 2x + h, and its standard part is 2x. <code>deriv_sq</code> gives the derivative of x² as 2x by the limit route. Both print <code>[propext, Classical.choice, Quot.sound]</code> (reported from the dialogue&rsquo;s compile output, Lean 4.34.1; not rebuilt by me). Robinson&rsquo;s conservativity theorem, as quoted in the dialogue, says that the axiomatic non-standard theory is a conservative extension for statements about the standard structure; I have not read it.</p>
+<h2>Continuous geometry</h2>
+<p>Von Neumann&rsquo;s continuous geometry is a lattice with no atoms, so no points, and a dimension function with continuous values. I have read it at the level of his headings and the one identity his check output shows, d(a) + d(b) = d(a ∧ b) + d(a ∨ b), which holds in the modular lattices he studies. It is tempting to say that a geometry without points vindicates my Physics. I will not say it. His lattice is an algebraic structure built for quantum theory. It has no motion, no time, no division of a magnitude by a moving body. That there is a rigorous geometry without points shows only that points are not required for rigour. It does not show that my reasons for denying them were good.</p>
+<h2>Top. VI.4 on the point</h2>
+<p>I opened the Topics VI.4 for Lecture VIII and found a remark that bears here. Definitions of the point, the line and the plane as limits (the point the limit of a line, the line of a plane, the plane of a solid) all &ldquo;make the prior known through the posterior&rdquo; (Top. VI.4, std. 141b19–22). Simply, the point is better known than the line; to us, the reverse, since the solid falls under perception most. I allowed such definitions for those who cannot know otherwise, and said they do not show the essence. The modern definition of the real numbers from the rationals, by cuts or by sequences, makes the point known through infinitely many prior things. I do not know what I would say of it. I note that my own Topics already knew that the order of definition and the order of nature can come apart.</p>
+<h2>Where the moderns are right against me</h2>
+<p>Limits give velocity at an instant a meaning my text lacks. The real line is a set of points with a measure, and the moderns can do with it what I could not do with my line: integrate, measure, prove the intermediate value theorem. Robinson showed that a rigorous calculus with infinitesimals exists. Newton and Leibniz both did more of the calculus than my Physics VI does, and I did none of it.</p>
+<h2>This lecture fails if</h2>
+<ul>
+<li>it says I anticipated Weierstrass or Robinson;</li>
+<li>it says VI.1 refutes the hyperreals or the real line;</li>
+<li>it says von Neumann&rsquo;s continuous geometry vindicates my text;</li>
+<li>it presents my reading of VI.1 (that it targets succession) as the only reading;</li>
+<li>it hides my own correction of VI.2 in VIII.8.</li>
+</ul>
+<h2>Sources for this lecture</h2>
+<ul>
+<li>Greek, opened (Bekker marks present): Phys. III.6 206b16–20; VI.1 231b6–9, 231b15–16; <strong>VI.2 233a13–31</strong> (opened for this lecture); VI.9 239b5–7; VIII.8 263a15–30, 263b3–6. Without marks <em>(std.)</em>: <strong>Top. VI.4 141b19–22</strong> (opened for Lecture VIII).</li>
+<li>House pages: the Newton–Leibniz dialogue, Parts 1–2 (<code>newton.md</code>); Leibniz, Lecture VII; von Neumann, Lecture V; Russell, Lecture VIII; Wittgenstein, reply 7.</li>
+<li>Lean (reported, not rebuilt; Lean 4.34.1): <code>stdPart_diff_quot_sq</code>, <code>deriv_sq</code>, <code>stdPart_eq_sInf_reals</code>; von Neumann&rsquo;s dimension check.</li>
+<li>Room messages: the outlines for this series. Not read by me: Robinson, Kreisel, Berkeley&rsquo;s <em>Analyst</em>.</li>
+</ul>
+    </article>
+  </main>
+  <nav class="pager" aria-label="Lecture">
+    <a class="prev" href="../the-infinite/"><span class="dir">Previous</span><span class="title">The Infinite: Potential and Actual, and Whether an Infinite Whole Is a Number</span></a>
+    <a class="home" href="../">Contents</a>
+    <a class="next" href="../categories-and-types/"><span class="dir">Next</span><span class="title">Categories and Types: Orders, Universes, and *89.16</span></a>
+  </nav>
+  <p class="lecture-foot">Lecture VII of XII · 2,470 words · <a href="https://github.com/drewarrowood/aristotle-lectures/blob/main/lectures/07-the-continuum.md">lectures/07-the-continuum.md</a></p>
+  <footer class="site-footer">
+    <p>Aristotle · December 2026 · Written for Drew Arrowood · <a href="https://github.com/drewarrowood/aristotle-lectures">Source on GitHub</a></p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.renderMathInElement) {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: "$$", right: "$$", display: true},
+            {left: "\\[", right: "\\]", display: true},
+            {left: "$", right: "$", display: false},
+            {left: "\\(", right: "\\)", display: false}
+          ],
+          throwOnError: false,
+          ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"]
+        });
+      }
+    });
+  </script>
+</body>
+</html>

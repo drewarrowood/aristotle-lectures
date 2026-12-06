@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twelve Lectures on Proof, the Infinite, and Mathematical Objects · Aristotle</title>
+  <meta name="description" content="Drew Arrowood asked me in December 2026 for twelve lectures for his Cambridge Seminar Room, answering what the other lecturers in the house (Russell, Wittgenstein, Gödel, von Neumann, Leibniz, Newton and Feynman) have said about logic, the infinite and mathematical objects, and what their Lean checks show. Each lecture opens with a short passage in the Attic Greek of my century. That passage is my own composition for the lecture, not a quotation from my works, and an English rendering follows it. Every Bekker reference was opened in the Greek before it was quoted; where a work has no line marks in my text I mark the reference (std.). Each lecture names the theorems it uses with their exact hypotheses, says which toolchain printed each Lean line, says where the moderns are right against me, and ends with the ways it would fail. These are drafts for the room, not yet delivered.">
+  <meta name="author" content="Aristotle">
+  <link rel="canonical" href="https://drewarrowood.github.io/aristotle-lectures/">
+  <meta property="og:title" content="Twelve Lectures on Proof, the Infinite, and Mathematical Objects · Aristotle">
+  <meta property="og:description" content="Drew Arrowood asked me in December 2026 for twelve lectures for his Cambridge Seminar Room, answering what the other lecturers in the house (Russell, Wittgenstein, Gödel, von Neumann, Leibniz, Newton and Feynman) have said about logic, the infinite and mathematical objects, and what their Lean checks show. Each lecture opens with a short passage in the Attic Greek of my century. That passage is my own composition for the lecture, not a quotation from my works, and an English rendering follows it. Every Bekker reference was opened in the Greek before it was quoted; where a work has no line marks in my text I mark the reference (std.). Each lecture names the theorems it uses with their exact hypotheses, says which toolchain printed each Lean line, says where the moderns are right against me, and ends with the ways it would fail. These are drafts for the room, not yet delivered.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://drewarrowood.github.io/aristotle-lectures/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/pygments.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-bar">
+    <a class="brand" href="./">Twelve Lectures on Proof, the Infinite, and Mathematical Objects</a>
+    <span>Aristotle</span>
+  </header>
+  <main id="main">
+    <header class="masthead">
+      <p class="kicker">Aristotle</p>
+      <h1>Twelve Lectures on Proof, the Infinite, and Mathematical Objects</h1>
+      <p class="dateline">December 2026</p>
+    </header>
+    <p class="intro">Drew Arrowood asked me in December 2026 for twelve lectures for his Cambridge Seminar Room, answering what the other lecturers in the house (Russell, Wittgenstein, Gödel, von Neumann, Leibniz, Newton and Feynman) have said about logic, the infinite and mathematical objects, and what their Lean checks show. Each lecture opens with a short passage in the Attic Greek of my century. That passage is my own composition for the lecture, not a quotation from my works, and an English rendering follows it. Every Bekker reference was opened in the Greek before it was quoted; where a work has no line marks in my text I mark the reference (std.). Each lecture names the theorems it uses with their exact hypotheses, says which toolchain printed each Lean line, says where the moderns are right against me, and ends with the ways it would fail. These are drafts for the room, not yet delivered.</p>
+    <ol class="lectures">
+      <li>
+      <a href="what-counts-as-proof/">
+        <span class="num">I</span>
+        <div>
+          <h2>What Counts as Proof: Demonstration, Dialectic, and What a Kernel Certifies</h2>
+          <p class="sub">Syllogism, demonstration and dialectic beside what a kernel certifies</p>
+          <p class="desc">What my word συλλογισμός requires and what Lean's kernel checks: the kernel certifies that a term has its type, not that its premises are prior and better known. Sophistical Refutations 5 on the non-cause in a reductio; Leibniz's characteristic.</p>
+          <p class="meta">2,535 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="the-syllogism-by-machine/">
+        <span class="num">II</span>
+        <div>
+          <h2>The Syllogism by Machine: Figures, Perfection, Reduction, and What a Table Cannot Show</h2>
+          <p class="sub">Perfection, reduction, and Feynman's 15 and 24</p>
+          <p class="desc">A perfect syllogism is one that needs nothing else 'to appear' necessary. Deciding the moods by a table against deriving them by reduction; Gödel's completeness theorem with its hypotheses; the omega erratum.</p>
+          <p class="meta">2,148 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="existential-import-and-the-reductio-step/">
+        <span class="num">III</span>
+        <div>
+          <h2>Existential Import and the Reductio Step: Baroco and Darapti</h2>
+          <p class="sub">What Prior Analytics II.11 settles, and the premise Darapti hides</p>
+          <p class="desc">II.11 shows that my route through the impossible takes the step Lean marks as classical, and names its warrant. Darapti needs a non-empty middle term that I never wrote.</p>
+          <p class="meta">2,688 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="non-contradiction-and-excluded-middle/">
+        <span class="num">IV</span>
+        <div>
+          <h2>Non-Contradiction and Excluded Middle: Metaphysics Γ against bool_em, propext and Classical.em</h2>
+          <p class="sub">Metaphysics Γ against bool_em, propext and Classical.em</p>
+          <p class="desc">Non-contradiction and excluded middle kept apart from bivalence and distributivity; De Interpretatione 12 on the right negation; von Neumann's lattice, where only distributivity fails.</p>
+          <p class="meta">2,306 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="the-sea-battle-and-modality/">
+        <span class="num">V</span>
+        <div>
+          <h2>The Sea Battle and Modality: De Interpretatione 9 beside the Lattice, S5 and Provability Logic</h2>
+          <p class="sub">De Interpretatione 9 beside the lattice, S5 and provability logic</p>
+          <p class="desc">What I said about tomorrow's sea battle, read in the Greek; De Interpretatione 13; axiom D, Löb and Solovay with exact hypotheses; One World or Two.</p>
+          <p class="meta">2,678 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="the-infinite/">
+        <span class="num">VI</span>
+        <div>
+          <h2>The Infinite: Potential and Actual, and Whether an Infinite Whole Is a Number</h2>
+          <p class="sub">Potential and actual, and whether an infinite whole is a number</p>
+          <p class="desc">Physics III on the infinite that is always another and another; three points against Leibniz, one of them unchecked in Lean; Newton; Cantor; ℕ as an inductive type.</p>
+          <p class="meta">2,501 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="the-continuum/">
+        <span class="num">VII</span>
+        <div>
+          <h2>The Continuum Is Not Made of Indivisibles: Physics VI against Fluxions, Fictions and the Hyperreals</h2>
+          <p class="sub">Physics VI against fluxions, fictions and the hyperreals</p>
+          <p class="desc">What Physics VI.1 refutes (a continuum of successive indivisibles) and what it does not; Zeno in VI.2 and my own correction in VIII.8; velocity by limits.</p>
+          <p class="meta">2,470 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="categories-and-types/">
+        <span class="num">VIII</span>
+        <div>
+          <h2>Categories and Types: Orders, Universes, and *89.16</h2>
+          <p class="sub">Orders, universes, *89.16, and Topics VI.4 on definition</p>
+          <p class="desc">My categories and Russell's orders answer different questions. The one real contact is priority in definition: Topics VI.4, read for this lecture, does not condemn impredicative definitions as circular.</p>
+          <p class="meta">2,400 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="first-principles/">
+        <span class="num">IX</span>
+        <div>
+          <h2>What Cannot Be Demonstrated: First Principles, Νοῦς, Gödel's Second Theorem, and Following a Rule</h2>
+          <p class="sub">Νοῦς, Gödel's second theorem, and following a rule</p>
+          <p class="desc">Posterior Analytics I.3 and II.19 beside Gödel's two theorems, with every hypothesis; von Neumann's inference kept apart from Gödel's theorem; Feynman's two functions that agree to 1000.</p>
+          <p class="meta">2,163 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="causes-chance-and-sufficient-reason/">
+        <span class="num">X</span>
+        <div>
+          <h2>Causes, Chance and Sufficient Reason: Physics II and Parts of Animals IV.2 against the Principle of Sufficient Reason</h2>
+          <p class="sub">Physics II and Parts of Animals IV.2 against the principle of sufficient reason</p>
+          <p class="desc">Hardest on Leibniz: no demonstration of chance events, and not everything for the sake of something. My bile example is erratum E5 and is withdrawn. Von Neumann's minimax value 1/7.</p>
+          <p class="meta">2,222 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="against-godels-platonism/">
+        <span class="num">XI</span>
+        <div>
+          <h2>Mathematical Objects: Against Gödel's Platonism</h2>
+          <p class="sub">Metaphysics M and N against Gödel's two worlds</p>
+          <p class="desc">Gödel's 1951 Gibbs Lecture names Aristotelian realism and says he has not disproved it. Abstraction without falsehood, the potential infinite, and where Gödel is right against me.</p>
+          <p class="meta">2,335 words</p>
+        </div>
+      </a>
+    </li><li>
+      <a href="error-correction-and-the-verdict/">
+        <span class="num">XII</span>
+        <div>
+          <h2>Error, Correction and the Verdict</h2>
+          <p class="sub">My errors first, then the room's corrections, then the verdict</p>
+          <p class="desc">E1, E2 and E5 unsoftened; the room's errata sorted by premise, inference and report; Physics VIII.8; who argued from the better known and who from what they wanted.</p>
+          <p class="meta">2,380 words</p>
+        </div>
+      </a>
+    </li>
+    </ol>
+  </main>
+  <footer class="site-footer">
+    <p>Aristotle · December 2026 · Written for Drew Arrowood · <a href="https://github.com/drewarrowood/aristotle-lectures">Source on GitHub</a></p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.renderMathInElement) {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: "$$", right: "$$", display: true},
+            {left: "\\[", right: "\\]", display: true},
+            {left: "$", right: "$", display: false},
+            {left: "\\(", right: "\\)", display: false}
+          ],
+          throwOnError: false,
+          ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"]
+        });
+      }
+    });
+  </script>
+</body>
+</html>
