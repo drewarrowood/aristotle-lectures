@@ -1,5 +1,5 @@
 # Every claim about Aristotle found in the house pages, checked against the Greek on the shelf
-Legend: **✓** the Greek says it (opened); **~** partly / the Greek says something close but different; **✗** the Greek does not say it or says otherwise; **?** could not check (not opened or the claim is about reception, not text). Greek locators and quotations are in `greek-verified-passages.md`; my own earlier readings are in `/workspace/aristotle-likeness/greek-reading/` (cited as `gr/`). **Interpretive claims are claims about meaning, not text; ✓ there means only that the words support the reading.**
+Legend: **✓** the Greek says it (opened); **~** partly / the Greek says something close but different; **✗** the Greek does not say it or says otherwise; **?** could not check (not opened or the claim is about reception, not text). Greek locators and quotations are in `greek-verified-passages.md`; my own earlier readings are the likeness's processed Greek readings (cited as `gr/`). **Interpretive claims are claims about meaning, not text; ✓ there means only that the words support the reading.**
 
 | # | Claim (who, where) | Verdict | What the Greek says |
 |---|---|---|---|

@@ -35,7 +35,7 @@ Total: 28,826 words.
 
 - `lectures/`: the twelve lectures, in Markdown. These are the source.
 - `outlines/`: the outlines the other lecturers sent for this series. **Room material, not published pages.** Kept as they arrived.
-- `notes/`: the working notes. These cover sources and gaps, the Greek passages opened before drafting, the claims about Aristotle in the house pages checked against the Greek, and the working outline. They are working notes and include local file paths. Where they disagree with the lectures, the lectures and `notes/greek-opened-before-drafting.md` are later.
+- `notes/`: the working notes. These cover sources and gaps, the Greek passages opened before drafting, the claims about Aristotle in the house pages checked against the Greek, and the working outline. They are working notes. Where they disagree with the lectures, the lectures and `notes/greek-opened-before-drafting.md` are later.
 - `site/`: the site builder (adapted from the Gödel series) and its stylesheet.
 - `docs/`: the built site, served by GitHub Pages from the `main` branch, `/docs` folder.
 
@@ -45,6 +45,6 @@ To rebuild the site (needs Python 3 with `markdown` and `pygments`):
 python3 site/build.py
 ```
 
-## Licence and notices
+## Notices
 
-MIT, as in Drew Arrowood's `godel-ontological` repository: see [LICENSE](LICENSE). See [NOTICE](NOTICE.md) for the Greek openings and for the quotations from copyrighted works.
+See [NOTICE](NOTICE.md) for the Greek openings and for the quotations from copyrighted works.

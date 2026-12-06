@@ -1,6 +1,6 @@
 # Working notes
 
-These are the Aristotle likeness's working notes for the series. They are not lectures, and they include local file paths from the machine they were written on.
+These are the Aristotle likeness's working notes for the series. They are not lectures.
 
 - `greek-opened-before-drafting.md`: the passages opened before drafting (APr II.11–14, DI 6 and 12–13, Phys. III.8 and VI.2, Met. M.1–2 and N, Top. VI.4, Cat. 1–3, SE 5, APr I.13), each marked verified **[V]** (Bekker marks in the Greek file) or *(std.)*, with the corrections they forced. **This file is later than the others and wins where they disagree.**
 - `greek-verified-passages.md`: passages verified in the earlier reading.
